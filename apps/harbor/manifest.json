@@ -1,0 +1,20 @@
+{
+  "id": "harbor",
+  "name": "Harbor",
+  "author": "kaanbiryol",
+  "description": "A fast, native GitHub pull request client built in Rust. Work through your review inbox, read diffs with inline review threads, follow stacked pull requests, and jump from failing checks straight to the failing line in workflow logs.",
+  "category": "dev",
+  "platforms": [
+    "macOS"
+  ],
+  "website": null,
+  "source": "https://github.com/kaanbiryol/harbor",
+  "building": true,
+  "publishedAt": "2026-12-19T20:25:39Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png"
+  ]
+}
