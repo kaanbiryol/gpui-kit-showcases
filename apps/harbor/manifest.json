@@ -2,7 +2,7 @@
   "id": "harbor",
   "name": "Harbor",
   "author": "kaanbiryol",
-  "description": "A fast, native GitHub pull request client built in Rust. Work through your review inbox, read diffs with inline review threads, follow stacked pull requests, and jump from failing checks straight to the failing line in workflow logs.",
+  "description": "A fast, native GitHub client for macOS, built in Rust.",
   "category": "dev",
   "platforms": [
     "macOS"
