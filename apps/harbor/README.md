@@ -18,13 +18,11 @@ Changed files sit in a tree with per-file review progress. Diffs are virtualized
 
 The overview gathers the description, activity timeline, reviewers, assignees and labels, alongside a merge checklist for approvals, checks, conflicts and open conversations. Stacked pull requests show their position in the stack and can be merged together.
 
-![A pull request overview with reviewers and the merge checklist](preview2.png)
-
 ## Checks and logs without the browser
 
 Checks and GitHub Actions runs live in the pull request. Workflow logs open inside Harbor, split by job and step, with search and jumps to the failed step and the next error, so a red check leads straight to the failing assertion.
 
-![A failing test in the workflow logs](preview3.png)
+![A failing test in the workflow logs](preview2.png)
 
 ## Local work when you need it
 
